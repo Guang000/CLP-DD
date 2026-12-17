@@ -6,7 +6,6 @@ A closed-form dataset distillation framework for the frozen-backbone linear-prob
 
 ## 📢 News
 
-* **Dec 2026:** Official code for **DINOv2 on ImageNet-100 (without DSA)** has been released!
 * **Sep 2026:** Our paper has been accepted to NeurIPS 2026!
 * **May 2026:** Preprint was released.
 
